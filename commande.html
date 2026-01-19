@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Commande - Baby & Me</title>
+    <link
+      rel="shortcut icon"
+      href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNjaj9_AhgmtDjB2OfV7sEj_CYr1hhJQIXBA&s"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="top-nav">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="commande-page">
+      <h2>🛒 Passer votre commande</h2>
+
+      <form action="#confirmation">
+        <input type="text" placeholder="Nom et Prénom" required />
+        <input type="tel" placeholder="Téléphone" required />
+        <input type="text" placeholder="Nom du produit" required />
+        <input type="number" placeholder="Quantité" required />
+
+        <button type="submit">Valider la commande</button>
+      </form>
+    </section>
+
+    <!-- Notification -->
+    <div id="confirmation" class="notification">
+      <h3>✅ Commande envoyée</h3>
+      <p>
+        Merci pour votre commande.<br />
+        Nous vous contacterons très bientôt.
+      </p>
+      <a href="#" class="close">Fermer</a>
+    </div>
+  </body>
+</html>
